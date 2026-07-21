@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Clinical imaging data
+*.nii
+*.nii.gz
+
+# Generated analysis tables
+icv.csv
+volumes.csv
+normalized_volumes.csv
+zscores.csv
+ref_icv.csv
+ref_volumes.csv
+ref_normalized_volumes.csv
+
+# MATLAB-generated files
+*.asv
+*.m~
